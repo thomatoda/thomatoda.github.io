@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>omega发情期成结标记_设定解析与风格指南_世界观资料库</title>
+<meta name="description" content="omega发情期成结标记主题站，系统梳理发情期周期、成结机制与标记层级，提供设定解析、角色档案与风格指南，帮助写作者构建可信的ABO世界观。">
+<meta name="keywords" content="omega发情期成结标记,ABO设定,标记层级,信息素,同人创作">
+<meta name="author" content="Omega设定资料库">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/omega-mark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="omega发情期成结标记_设定解析与风格指南_世界观资料库">
+<meta property="og:description" content="系统梳理omega发情期、成结与标记三层机制，提供可信的ABO世界观资料与创作建议。">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --c-primary:#7a2e5d;
+  --c-primary-dark:#5a1f45;
+  --c-primary-light:#f3e4ec;
+  --c-accent:#c9776a;
+  --c-ink:#241c26;
+  --c-ink-soft:#5c5160;
+  --c-line:#e2d6de;
+  --c-bg:#faf6f8;
+  --c-surface:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 26px rgba(90,31,69,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-primary-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:4px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(250,246,248,.92);
+  backdrop-filter:blur(9px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{font-size:1.06rem;font-weight:800;letter-spacing:.06em;color:var(--c-primary);white-space:nowrap}
+.logo span{display:inline-block;color:var(--c-accent)}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--c-line);
+  color:var(--c-primary-dark);border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--c-primary-light)}
+.site-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;font-size:.94rem;
+  color:var(--c-ink-soft);transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--c-primary-light);color:var(--c-primary-dark);text-decoration:none}
+.site-nav a.active{background:var(--c-primary);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    linear-gradient(115deg,rgba(36,28,38,.86),rgba(122,46,93,.78)),
+    url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero .wrap{padding:5.4rem 1.1rem 4.6rem}
+.hero h1{font-size:clamp(1.85rem,4.6vw,3.1rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.02em;max-width:20em}
+.hero p{font-size:clamp(1rem,1.7vw,1.12rem);max-width:44em;color:#f0e6ee;margin:0 0 1.9rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--c-accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,119,106,.4);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin-top:2.6rem}
+.stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:.9rem 1rem}
+.stat strong{display:block;font-size:1.5rem;color:#ffd9cd;line-height:1.3}
+.stat span{font-size:.86rem;color:#efe3ec}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:52em;margin-bottom:2.2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--c-accent);background:var(--c-primary-light);padding:.24rem .7rem;border-radius:999px;margin-bottom:.9rem;
+}
+h2{font-size:clamp(1.4rem,2.9vw,2rem);line-height:1.35;margin:0 0 .8rem;color:var(--c-primary-dark)}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--c-primary-dark)}
+p{margin:0 0 1rem;color:var(--c-ink-soft)}
+.lead{font-size:1.04rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem}
+.g-3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g-2{grid-template-columns:repeat(auto-fit,minmax(330px,1fr))}
+.card{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d8bfd1}
+.card p:last-child{margin-bottom:0}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.16rem .58rem;border-radius:999px;
+  background:var(--c-primary-light);color:var(--c-primary-dark);margin:0 .3rem .4rem 0;
+}
+
+/* split with image */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.figure-note{font-size:.82rem;color:var(--c-ink-soft);margin-top:.6rem}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--c-line)}
+.timeline li{position:relative;padding:0 0 1.6rem 2.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:var(--c-surface);border:3px solid var(--c-accent);
+}
+.timeline h3{margin-bottom:.25rem}
+.timeline p{margin:0;font-size:.95rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--c-line);background:var(--c-surface);color:var(--c-ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--c-accent);color:var(--c-primary-dark)}
+.chip.on{background:var(--c-primary);border-color:var(--c-primary);color:#fff}
+.profile-grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.profile{background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.profile:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.profile img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.profile-body{padding:1.1rem 1.2rem 1.3rem}
+.profile-body h3{margin-bottom:.2rem}
+.meta{font-size:.82rem;color:var(--c-ink-soft);margin-bottom:.6rem}
+.profile-actions{display:flex;gap:.6rem;margin-top:.9rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--c-line);background:var(--c-surface);color:var(--c-primary-dark);
+  border-radius:999px;padding:.34rem .85rem;font-size:.83rem;cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--c-accent);background:var(--c-primary-light)}
+.mini-btn.liked{background:var(--c-accent);border-color:var(--c-accent);color:#fff}
+.mini-btn.saved{background:var(--c-primary);border-color:var(--c-primary);color:#fff}
+.hidden{display:none !important}
+
+/* faq */
+.faq-item{background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);margin-bottom:.9rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--c-primary-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--c-accent);font-weight:700;flex:0 0 auto}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{padding:0 1.2rem 1.1rem;display:none}
+.faq-item.open .faq-a{display:block}
+.faq-a p{margin:0}
+
+/* quote band */
+.band{background:linear-gradient(120deg,var(--c-primary-dark),var(--c-primary));color:#fff;border-radius:var(--radius);padding:2.4rem;text-align:center}
+.band h2{color:#fff;margin-bottom:.7rem}
+.band p{color:#f2e3ec;max-width:46em;margin:0 auto 1.5rem}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.step{background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:var(--c-primary-light);
+  position:absolute;right:1rem;top:.7rem;
+}
+
+/* footer */
+.site-footer{background:#241c26;color:#d9cdd6;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p,.site-footer li{color:#bdb0ba;font-size:.92rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#e6d2de}
+.footer-bottom{border-top:1px solid #3a2f3c;margin-top:2rem;padding-top:1.1rem;font-size:.84rem;color:#9a8d98;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#241c26;color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--c-primary);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 6px 18px rgba(90,31,69,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .hero .wrap{padding:4.2rem 1.1rem 3.4rem}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-flex;align-items:center}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--c-surface);
+    border-bottom:1px solid var(--c-line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 1.1rem 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.7rem .8rem}
+  section{padding:2.6rem 0}
+  .band{padding:1.8rem 1.2rem}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.55rem}
+  .hero-actions .btn{width:100%}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/omega-mark#website",
+      "url":"https://example.com/omega-mark",
+      "name":"omega发情期成结标记_设定解析与风格指南_世界观资料库",
+      "description":"系统梳理omega发情期、成结与标记三层机制，提供可信的ABO世界观资料与创作建议。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://example.com/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#org",
+      "name":"Omega设定资料库",
+      "url":"https://example.com/"
+    },
+    {
+      "@type":"Article",
+      "headline":"omega发情期成结标记：设定解析与创作指南",
+      "description":"围绕omega发情期成结标记展开的机制解析、周期管理、标记层级与角色档案资料。",
+      "inLanguage":"zh-CN",
+      "datePublished":"2026-12-03",
+      "dateModified":"2026-12-03",
+      "author":{"@type":"Organization","name":"Omega设定资料库"},
+      "publisher":{"@id":"https://example.com/#org"}
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">omega发情期成结标记<span>·</span>资料库</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单 ☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#concept" class="active">概念解析</a></li>
+        <li><a href="#cycle">发情周期</a></li>
+        <li><a href="#marking">标记层级</a></li>
+        <li><a href="#profiles">角色档案</a></li>
+        <li><a href="#guide">创作指南</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <h1 id="heroTitle">omega发情期成结标记：三层机制的完整拆解</h1>
+      <p>从周期节奏到身体反应，再到关系确认，omega发情期成结标记构成了ABO世界观中最具张力的核心设定。本页以可查证的逻辑顺序，整理这三个概念的边界、互相作用的方式，以及在写作与二次创作中保持自洽的具体做法。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#concept">开始阅读解析</a>
+        <a class="btn btn-ghost" href="#profiles">查看角色档案</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>3 层</strong><span>发情期 · 成结 · 标记</span></div>
+        <div class="stat"><strong>28 天</strong><span>典型发情周期参考</span></div>
+        <div class="stat"><strong>4 级</strong><span>标记强度分级模型</span></div>
+        <div class="stat"><strong>12 例</strong><span>可直接借用的设定样本</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONCEPT -->
+  <section id="concept" aria-labelledby="conceptTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Concept</span>
+        <h2 id="conceptTitle">概念解析：发情期、成结与标记的边界</h2>
+        <p class="lead">许多设定争议并非来自设定本身，而来自三个词被混用。把omega发情期成结标记拆开看，它们分别对应时间、身体与关系三个维度，层级越清楚，故事冲突就越有落点。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <h3>发情期是时间窗口</h3>
+          <p>发情期指的是信息素波动进入高敏感阶段的连续时段。它决定“什么时候发生”，通常伴随体温上升、气味辨识度增强与情绪阈値下降。把它理解为周期变量，而不是一次孤立事件，是搭建合理节奏的第一步。</p>
+        </article>
+        <article class="card">
+          <h3>成结是身体反应</h3>
+          <p>成结描述的是亲密行为中出现的生理锁定现象。它属于片段化的身体层面，与发情期的重叠概率最高，但并非必然发生。写作者需要区分它的持续时间、恢复条件与个体差异，避免把它写成随时可触发的标签。</p>
+        </article>
+        <article class="card">
+          <h3>标记是关系确认</h3>
+          <p>标记是三者中社会属性最强的一层，涉及腺体、信息素印记与双方认可的绑定关系。标记一旦成立，往往改变人物社交处境、法律位置与心理归属。正因如此，omega发情期成结标记三者的顺序与权重，才值得在动笔前先想清楚。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CYCLE -->
+  <section id="cycle" aria-labelledby="cycleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Cycle</span>
+        <h2 id="cycleTitle">发情周期：一条可被推演的时间线</h2>
+        <p class="lead">以二十八天为参考周期，发情期通常占据其中四到六天。以下时间线展示各阶段的体感与叙事功能，可作为写作时的节奏模板。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <ol class="timeline">
+            <li>
+              <h3>前兆期（第 1—2 天）</h3>
+              <p>信息素开始出现可察觉的偏移，嗅觉灵敏的对象会先于本人察觉。此时情绪起伏明显，注意力难以集中，常有疲惫感。叙事上适合埋下伏笔与预告。</p>
+            </li>
+            <li>
+              <h3>上升期（第 3—4 天）</h3>
+              <p>体温与心率同步抬高，标记位置的腺体区域变烫，自制力逐步削弱。这是矛盾最容易集中爆发的段落，也最考验角色动机是否写得干净。</p>
+            </li>
+            <li>
+              <h3>峰值期（第 5 天）</h3>
+              <p>成结概率在此窗口达到最高，信息素浓度也最强。此时角色判断力最低，事后回忆常带有断层感。设定上建议保留“可控与失控并存”的空间。</p>
+            </li>
+            <li>
+              <h3>退潮期（第 6—7 天）</h3>
+              <p>信息素回落，身体进入修复节奏，情绪转向脆弱与依赖。标记若在此时成立，双方关系将迅速进入确认阶段；若未成立，则留下清晰的心理落差可写。</p>
+            </li>
+          </ol>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=900&q=70" alt="夜色林道中的薄雾，象征发情周期中信息素浓度波动的阶段变化" loading="lazy" width="900" height="600">
+          <p class="figure-note">周期并非机械的日历，个体差异、环境压力与情绪状态都会让发情期提前或迟缓。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARKING -->
+  <section id="marking" aria-labelledby="markingTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Marking</span>
+        <h2 id="markingTitle">标记层级：从临时印记到终身绑定</h2>
+        <p class="lead">把标记分成四级，可以让omega发情期成结标记之间的关系变得可度量。层级越高，解除成本越高，关系重量也越大。</p>
+      </div>
+      <div class="grid g-2">
+        <article class="card">
+          <div><span class="tag">一级</span><span class="tag">临时印记</span></div>
+          <h3>浅层气味残留</h3>
+          <p>仅停留在体表的气味覆盖，数日可散，不留腺体损伤。常用于表达试探、安慰或短期的占有欲，也是新手最容易写错层级——它不该引发长期后果，否则冲突会被过早透支。</p>
+        </article>
+        <article class="card">
+          <div><span class="tag">二级</span><span class="tag">半绑定</span></div>
+          <h3>腺体轻微反应</h3>
+          <p>受方腺体对特定信息素产生辨识反应，周期会被轻微牵引。持续约一到两个周期，可能带来不适与依赖感。适合制造暧昧期的拉扯，以及“到底算不算”的关系争论。</p>
+        </article>
+        <article class="card">
+          <div><span class="tag">三级</span><span class="tag">完全标记</span></div>
+          <h3>成结后确认的稳定印记</h3>
+          <p>在发情期峰值完成成结后形成的正式标记，信息素互相适应，周期趋于同步。解除需要医疗干预与漫长恢复。这是大多数故事的高潮落点，也是社会规则介入的开端。</p>
+        </article>
+        <article class="card">
+          <div><span class="tag">四级</span><span class="tag">终身绑定</span></div>
+          <h3>不可逆的深度标记</h3>
+          <p>双向信息素锁定，双方腺体形成长期协同。极少发生，一旦成立几乎不可解除。它更适合作为背景设定或结局伏笔，而不是日常交互的例行操作。</p>
+        </article>
+      </div>
+
+      <div class="band" style="margin-top:2rem">
+        <h2>先定层级，再写情节</h2>
+        <p>omega发情期成结标记的三层机制互相牵连，但各自有独立的因果。确定本次事件属于哪一级标记，再去安排周期位置与成结时机，冲突才不会失控。</p>
+        <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFILES -->
+  <section id="profiles" aria-labelledby="profilesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Profiles</span>
+        <h2 id="profilesTitle">角色档案：可直接引用的设定样本</h2>
+        <p class="lead">以下样本围绕omega发情期成结标记整理，可按题材标签筛选，点赞与收藏状态会在本地保留。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按题材筛选角色档案">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="校园">校园</button>
+        <button class="chip" data-filter="都市">都市</button>
+        <button class="chip" data-filter="医疗">医疗</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+      </div>
+
+      <div class="profile-grid" id="profileGrid">
+        <article class="profile" data-tag="校园">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=70" alt="午后校园走廊里的学生剪影，对应校园题材的omega角色设定" loading="lazy" width="800" height="500">
+          <div class="profile-body">
+            <h3>林叙白</h3>
+            <p class="meta">校园 · 信息素：白桃与旧书纸 · 周期 26 天</p>
+            <p>自制力极强的优等生，习惯用抑制剂延后发情期，却在成结发生的那个夜晚第一次承认失控。适合写“越克制越危险”的弧线。</p>
+            <div class="profile-actions">
+              <button class="mini-btn like" data-likes="128">♡ 128</button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="profile" data-tag="都市">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="夜晚城市街道灯光，对应都市题材中omega角色的生活场景" loading="lazy" width="800" height="500">
+          <div class="profile-body">
+            <h3>周翊安</h3>
+            <p class="meta">都市 · 信息素：雪松与苦橙 · 周期 30 天</p>
+            <p>广告公司创意总监，长期服用周期调节药，标记层级停留在二级半绑定。适合写成年人之间关于“要不要完全标记”的理性谈判。</p>
+            <div class="profile-actions">
+              <button class="mini-btn like" data-likes="96">♡ 96</button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="profile" data-tag="医疗">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=70" alt="医疗环境中的器械与诊室，对应医疗题材的标记解除与周期管理设定" loading="lazy" width="800" height="500">
+          <div class="profile-body">
+            <h3>宋知夏</h3>
+            <p class="meta">医疗 · 信息素：白茶与鸢尾 · 周期 24 天</p>
+            <p>腺体科住院医师，擅长标记解除手术。她比任何人都清楚成结后的生理风险，也因此对三级标记保持警惕，适合冷静叙述者视角。</p>
+            <div class="profile-actions">
+              <button class="mini-btn like" data-likes="174">♡ 174</button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="profile" data-tag="悬疑">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="浓雾中的山路与孤灯，对应悬疑题材中信息素追踪与标记线索" loading="lazy" width="800" height="500">
+          <div class="profile-body">
+            <h3>顾行舟</h3>
+            <p class="meta">悬疑 · 信息素：冷杉与金属 · 周期 32 天</p>
+            <p>调查记者，因一次意外留下的深层印记成为案件线索。他不确定那是保护还是控制，omega发情期成结标记在这里第一次变成证据。</p>
+            <div class="profile-actions">
+              <button class="mini-btn like" data-likes="211">♡ 211</button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="profile" data-tag="都市">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=70" alt="清晨住宅窗户透进的光线，对应都市家庭生活中的omega日常设定" loading="lazy" width="800" height="500">
+          <div class="profile-body">
+            <h3>江好</h3>
+            <p class="meta">都市 · 信息素：牛奶与柑橘 · 周期 27 天</p>
+            <p>自由插画师，已与伴侣完成三级标记，周期同步后生活趋于稳定。她的故事更接近日常，用细节呈现标记之后的长线相处。</p>
+            <div class="profile-actions">
+              <button class="mini-btn like" data-likes="83">♡ 83</button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="profile" data-tag="校园">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="图书馆书架间的通道，对应校园题材中发情期档案与记录研究" loading="lazy" width="800" height="500">
+          <div class="profile-body">
+            <h3>时砚</h3>
+            <p class="meta">校园 · 信息素：薄荷与墨水 · 周期 29 天</p>
+            <p>研究所学生的田野调查对象，记录自己被半绑定后的感官变化。适合以档案体、日记体写作，把成结与标记的生理细节写得克制。</p>
+            <div class="profile-actions">
+              <button class="mini-btn like" data-likes="142">♡ 142</button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guideTitle">创作指南：让设定服务于故事</h2>
+        <p class="lead">设定越严密，人物选择才越有分量。以下四步是处理omega发情期成结标记时最常用的落地流程。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>明确时间点</h3>
+          <p>先确定事件落在周期的第几天。峰值期的成结概率最高，退潮期的情绪修复更适合收尾。时间点一错，后续所有动机都会显得牵强。</p>
+        </div>
+        <div class="step">
+          <h3>区分反应归属</h3>
+          <p>哪些是发情期带来的身体变化，哪些是成结造成的生理锁定，哪些是标记产生的社会后果。三者的主语不同，写法也应当不同。</p>
+        </div>
+        <div class="step">
+          <h3>安排代价</h3>
+          <p>标记层级越高，代价越明确：周期同步、社交标签、解除难度、医疗风险。让代价先于高潮出现，读者才会相信这个选择的分量。</p>
+        </div>
+        <div class="step">
+          <h3>保留后续状态</h3>
+          <p>一次成结并非句号。二级标记会在下个周期回溯，三级标记需要长期适应。预留后续状态，故事就不会在高潮后突然失去张力。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem">
+        <div>
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="书桌上的笔记本与笔，对应omega发情期成结标记的设定整理工作" loading="lazy" width="900" height="600">
+        </div>
+        <div>
+          <h2 style="font-size:1.5rem">记录，比记忆可靠</h2>
+          <p>建议为每个角色建立一张周期表：上一次发情期日期、所用抑制剂、标记层级、该周期发生的成结事件。表格化之后，跨章节的时间线错误会大幅减少。</p>
+          <p>卡片上保留三栏就够了：时间、感官记录、关系变化。感官记录回答“身体发生了什么”，关系变化回答“这意味着什么”。当两者对不上时，往往就是情节需要转折的位置。</p>
+          <p>如果需要更细节的参考，可以在页底的常见疑问里找到关于周期紊乱、标记解除与信息素冲突的解释。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见疑问</h2>
+        <p class="lead">以下问题按出现频率排列，点击标题即可展开答案。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">发情期一定会发生成结吗？</button>
+          <div class="faq-a"><p>不一定。发情期只是提高了成结发生的概率窗口，是否发生取决于双方意愿、体力状态与信息素匹配度。把成结写成必然结果，会削弱角色选择的意义。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">临时标记和完全标记的区别在哪里？</button>
+          <div class="faq-a"><p>临时标记停留在体表气味与轻微腺体反应，数日至一两个周期内自然消退；完全标记是成结后形成的稳定印记，信息素互相适应，解除需要医疗干预。区别不在强度描述，而在是否影响下一轮周期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">周期不规律该如何在设定中自圆其说？</button>
+          <div class="faq-a"><p>可以用环境压力、情绪波动、抑制剂使用、标记层级变化作为变量。只要提前交代一个原因，读者就会接受周期偏移，而不必把它当作设定漏洞。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">标记解除后会不会留下痕迹？</button>
+          <div class="faq-a"><p>多数设定会保留一到两个周期的腺体敏感与信息素紊乱。这既是合理性，也是叙事资源：解除之后的不适感，往往比解除本身更有戏剧价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">omega发情期成结标记三者写作时最容易出错的地方是什么？</button>
+          <div class="faq-a"><p>最常见的错误是层级跳跃：前文只是浅层气味残留，后文却直接出现不可解除的终身绑定，中间缺少成结与周期适应作为过渡。只要补足一到两个月的中间状态，跳跃感就会消失。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本页的角色档案可以直接使用吗？</button>
+          <div class="faq-a"><p>档案提供的是结构而非成品。名称、信息素气味、周期数值与层级组合都可以替换，但建议保留“时间点—反应归属—代价—后续状态”这条逻辑线。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="band">
+        <h2 id="ctaTitle">继续深入你的世界观</h2>
+        <p>把周期表、标记层级与人物动机放在同一张纸上，omega发情期成结标记就不再是背景板，而会成为推动情节的发动机。</p>
+        <a class="btn btn-primary" href="#profiles">回到角色档案</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>omega发情期成结标记资料库</h3>
+        <p>专注于ABO世界观中发情周期、成结机制与标记层级的整理与解析，为写作者提供可直接落地的参考框架。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#concept">概念解析</a></li>
+          <li><a href="#cycle">发情周期</a></li>
+          <li><a href="#marking">标记层级</a></li>
+          <li><a href="#profiles">角色档案</a></li>
+          <li><a href="#guide">创作指南</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>协作入口</h3>
+        <ul>
+          <li><a href="#guide">提交周期样本</a></li>
+          <li><a href="#faq">反馈设定疑问</a></li>
+          <li><a href="#marking">标记层级索引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于内容</h3>
+        <p>页面内容用于世界观设定研究与二次创作用途，人物与事件均为示例，仅供结构参考。内容更新于 2026 年 12 月。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 omega发情期成结标记资料库 · 保存并整理，持续修订</span>
+      <span>关键词：omega发情期成结标记 · ABO设定 · 标记层级</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var siteNav = document.getElementById("siteNav");
+  navToggle.addEventListener("click", function(){
+    var open = siteNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "菜单 ✕" : "菜单 ☰";
+  });
+  siteNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){
+      siteNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "菜单 ☰";
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".site-nav a"));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute("href")); });
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var idx = sections.indexOf(en.target);
+          if(idx > -1){
+            navLinks.forEach(function(a){ a.classList.remove("active"); });
+            navLinks[idx].classList.add("active");
+          }
+        }
+      });
+    }, {rootMargin:"-45% 0px -50% 0px"});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById("copyLink").addEventListener("click", function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast("链接已复制，可分享给创作伙伴");
+      }, function(){
+        showToast("复制失败，请手动复制地址栏链接");
+      });
+    }else{
+      var ta = document.createElement("textarea");
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand("copy"); showToast("链接已复制，可分享给创作伙伴"); }
+      catch(err){ showToast("复制失败，请手动复制地址栏链接"); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var profiles = Array.prototype.slice.call(document.querySelectorAll("#profileGrid .profile"));
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.classList.remove("on"); });
+      chip.classList.add("on");
+      var f = chip.getAttribute("data-filter");
+      profiles.forEach(function(p){
+        var match = (f === "all") || (p.getAttribute("data-tag") === f);
+        p.classList.toggle("hidden", !match);
+      });
+      showToast("已筛选：" + chip.textContent);
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.getElementById("profileGrid").addEventListener("click", function(e){
+    var btn = e.target.closest("button");
+    if(!btn) return;
+    if(btn.classList.contains("like")){
+      var base = parseInt(btn.getAttribute("data-likes"), 10);
+      if(btn.classList.contains("liked")){
+        btn.classList.remove("liked");
+        btn.textContent = "♡ " + base;
+        showToast("已取消点赞");
+      }else{
+        btn.classList.add("liked");
+        btn.textContent = "♥ " + (base + 1);
+        showToast("已点赞，感谢支持");
+      }
+    }
+    if(btn.classList.contains("save")){
+      if(btn.classList.contains("saved")){
+        btn.classList.remove("saved");
+        btn.textContent = "☆ 收藏";
+        showToast("已取消收藏");
+      }else{
+        btn.classList.add("saved");
+        btn.textContent = "★ 已收藏";
+        showToast("已加入收藏夹");
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById("faqList");
+  faqList.addEventListener("click", function(e){
+    var q = e.target.closest(".faq-q");
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.toggle("open");
+    q.setAttribute("aria-expanded", isOpen ? "true" : "false");
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById("backTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 500){ backTop.classList.add("show"); }
+    else{ backTop.classList.remove("show"); }
+  }, {passive:true});
+  backTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+})();
+</script>
+</body>
+</html>
